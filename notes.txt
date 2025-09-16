@@ -1,0 +1,118 @@
+1. Introduction to React
+
+React ek JavaScript library hai (framework nahi).
+
+Facebook ne banaya, aur iska kaam hai UI (User Interface) banana.
+
+React ka use karke hum Single Page Application (SPA) banate hain.
+
+SPA matlab ek hi page rehta hai, bas content dynamically change hota hai.
+
+#Why React?
+
+Reusable Components
+
+Fast rendering (Virtual DOM)
+
+Declarative code (asaani se samajhne aur maintain karne layak)
+
+Huge community support
+
+
+2. Components
+
+React app = chhote-chhote blocks → Components
+
+2 types:
+
+Functional Components (modern & recommended)
+
+Class Components (old style, ab kam use hote hain)
+
+Example Functional Component:
+
+function Hello() {
+  return <h1>Hello React 👋</h1>;
+}
+
+
+Reuse:
+
+<Hello />
+<Hello />
+
+3. JSX (JavaScript XML)
+
+JSX = HTML + JavaScript ka mix.
+
+{} curly braces ke andar JS code likh sakte ho.
+
+const name = "Shristi";
+return <h1>Hello {name}</h1>;
+
+
+Rules:
+
+Ek component ke andar ek hi parent element hona chahiye.
+
+Class name likhne ke liye className use karte hain.
+
+
+4. Props (Properties)
+
+Parent → Child data bhejne ke liye use hote hain.
+
+Read only hote hain.
+
+function Welcome(props) {
+  return <h2>Hello {props.name}</h2>;
+}
+<Welcome name="Shristi" /> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//WHAT IS React
+//WHY React
+//FILES RUNNING PROCESS-- WHICH RUNS FIRST 
+<> </>  ---> fragment tag
+DIFF B/W LIBRARY AND framework
+jsxx - javascropt xml
+file and folder structures
+  package-json -project details
+    package-lock.json -project nested detail
+      readme.md - documentation
+        vite.config.js -
+          eslint.config.js -ecmascript config
+            gitignore -
+              index 
+                main.jsx
+                  public
+                    node_modules
+
+ components
+ what ,how to use,role
+ types of components
+ diff btw components and functions
+
+import and export of components,variables,constatnts,fnction
+diff btw default export nd name export
+
+jsx-
+  what,ex,withoyt React
+   
+   state
